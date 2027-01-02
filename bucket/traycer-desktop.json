@@ -1,13 +1,13 @@
 {
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Traycer desktop app",
   "homepage": "https://traycer.ai",
   "license": "MIT",
-  "notes": "Release notes: https://github.com/traycerai/traycer/releases/tag/desktop-v2.0.2",
+  "notes": "Release notes: https://github.com/traycerai/traycer/releases/tag/desktop-v2.0.3",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.2/traycer-desktop-windows-x64.exe#/dl.7z",
-      "hash": "f785e80bbf7dc6ee414bd532c588fa35c0d71e24b237475fe06137327647ca63"
+      "url": "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.3/traycer-desktop-windows-x64.exe#/dl.7z",
+      "hash": "73310c701fa8513854cd0abd7406b9e2aec3d2e2e45d9ac68778b415d6286d6d"
     }
   },
   "installer": {
